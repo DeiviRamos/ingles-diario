@@ -1,0 +1,111 @@
+{
+  "actualizado": "2026-11-29",
+  "nivel": "A2",
+  "tema_actual": "1.1 Verb to be, pronombres, posesivos",
+  "racha": 0,
+  "dias_totales": 0,
+  "ejercicios": {
+    "correctos": 0,
+    "incorrectos": 0
+  },
+  "vocab": {
+    "total": 0,
+    "aprendidas": 0
+  },
+  "habilidades": {
+    "GRAM": 0,
+    "VOC": 0,
+    "READ": 0,
+    "LIST": 0,
+    "WRITE": 0,
+    "SPEAK": 0
+  },
+  "modulos": [
+    {
+      "n": 1,
+      "nombre": "Bases sólidas",
+      "nivel": "A2",
+      "subtemas": 7,
+      "dominados": 0
+    },
+    {
+      "n": 2,
+      "nombre": "El pasado y el futuro",
+      "nivel": "A2",
+      "subtemas": 7,
+      "dominados": 0
+    },
+    {
+      "n": 3,
+      "nombre": "Tiempos perfectos",
+      "nivel": "B1",
+      "subtemas": 6,
+      "dominados": 0
+    },
+    {
+      "n": 4,
+      "nombre": "Estructuras de frase",
+      "nivel": "B1",
+      "subtemas": 6,
+      "dominados": 0
+    },
+    {
+      "n": 5,
+      "nombre": "Condicionales y modales",
+      "nivel": "B1",
+      "subtemas": 6,
+      "dominados": 0
+    },
+    {
+      "n": 6,
+      "nombre": "Voz pasiva y reported speech",
+      "nivel": "B1",
+      "subtemas": 6,
+      "dominados": 0
+    },
+    {
+      "n": 7,
+      "nombre": "Gramática B2",
+      "nivel": "B2",
+      "subtemas": 6,
+      "dominados": 0
+    },
+    {
+      "n": 8,
+      "nombre": "Discurso y cohesión",
+      "nivel": "B2",
+      "subtemas": 6,
+      "dominados": 0
+    },
+    {
+      "n": 9,
+      "nombre": "Inglés profesional",
+      "nivel": "B2",
+      "subtemas": 6,
+      "dominados": 0
+    },
+    {
+      "n": 10,
+      "nombre": "Gramática C1",
+      "nivel": "C1",
+      "subtemas": 6,
+      "dominados": 0
+    },
+    {
+      "n": 11,
+      "nombre": "Precisión y estilo",
+      "nivel": "C1",
+      "subtemas": 6,
+      "dominados": 0
+    },
+    {
+      "n": 12,
+      "nombre": "Dominio",
+      "nivel": "C2",
+      "subtemas": 7,
+      "dominados": 0
+    }
+  ],
+  "errores_abiertos": [],
+  "historial": []
+}
