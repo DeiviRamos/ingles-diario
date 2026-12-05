@@ -3,7 +3,7 @@
 - **Nivel actual:** A2 (consolidando)
 - **Tema actual:** Módulo 1.1 — [GRAM] Verb to be, pronombres, posesivos
 - **Racha:** 0 días
-- **Última sesión:** 2026-12-01 (pendiente de respuesta; también pendiente la del 2026-11-30)
+- **Última sesión:** 2026-12-05 (🌎 sábado: arrendar una pieza — pendiente de respuesta; también pendientes 2026-11-30 y 2026-12-01)
 
 ## Temas dominados
 (ninguno aún)

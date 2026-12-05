@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-05",
   "nivel": "A2",
   "tema_actual": "1.1 Verb to be, pronombres, posesivos",
   "racha": 0,
@@ -9,7 +9,7 @@
     "incorrectos": 0
   },
   "vocab": {
-    "total": 14,
+    "total": 22,
     "aprendidas": 0
   },
   "habilidades": {
@@ -121,6 +121,14 @@
       "tema": "1.1 Verb to be, pronombres, posesivos (refuerzo: 's, mine/yours, whose)",
       "tipo": "normal",
       "total": 37,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-05",
+      "tema": "🌎 Vivir afuera: arrendar una pieza",
+      "tipo": "sabado",
+      "total": 38,
       "correctos": 0,
       "respondido": false
     }
