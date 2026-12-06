@@ -27,3 +27,11 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V020 | lease | contrato de arriendo | The minimum lease is 6 months. | LIIS | 0 | 2026-12-06 | nueva |
 | V021 | available | disponible | Is the room still available? | a-VEI-la-bl | 0 | 2026-12-06 | nueva |
 | V022 | viewing | visita para ver una propiedad | Can I book a viewing? | VIU-ing | 0 | 2026-12-06 | nueva |
+| V023 | repository (repo) | repositorio | The repo is on GitHub. | ri-PO-zi-to-ri / REE-po | 0 | 2026-12-07 | nueva |
+| V024 | branch | rama (de código) | Create a new branch first. | BRANCH | 0 | 2026-12-07 | nueva |
+| V025 | commit | guardar cambios con un mensaje; un commit | Every commit needs a clear message. | ko-MIT | 0 | 2026-12-07 | nueva |
+| V026 | bug | error en el código | There is a bug in the report. | BAG | 0 | 2026-12-07 | nueva |
+| V027 | fix | arreglar; un arreglo | A fix is in progress. | FIKS | 0 | 2026-12-07 | nueva |
+| V028 | feature | funcionalidad | Dark mode is a new feature. | FII-cher | 0 | 2026-12-07 | nueva |
+| V029 | deploy | desplegar a producción | We deploy on Fridays. | di-PLOI | 0 | 2026-12-07 | nueva |
+| V030 | update | actualización; novedades; actualizar | Version 0.3 is the latest update. | UP-deit | 0 | 2026-12-07 | nueva |

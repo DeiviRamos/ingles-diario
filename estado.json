@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05",
+  "actualizado": "2026-12-06",
   "nivel": "A2",
   "tema_actual": "1.1 Verb to be, pronombres, posesivos",
   "racha": 0,
@@ -9,7 +9,7 @@
     "incorrectos": 0
   },
   "vocab": {
-    "total": 22,
+    "total": 30,
     "aprendidas": 0
   },
   "habilidades": {
@@ -129,6 +129,14 @@
       "tema": "🌎 Vivir afuera: arrendar una pieza",
       "tipo": "sabado",
       "total": 38,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-06",
+      "tema": "💻 Inglés tech: README, commits y stand-up",
+      "tipo": "domingo",
+      "total": 37,
       "correctos": 0,
       "respondido": false
     }
