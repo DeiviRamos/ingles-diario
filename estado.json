@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-07",
   "nivel": "A2",
   "tema_actual": "1.1 Verb to be, pronombres, posesivos",
   "racha": 0,
@@ -9,7 +9,7 @@
     "incorrectos": 0
   },
   "vocab": {
-    "total": 30,
+    "total": 35,
     "aprendidas": 0
   },
   "habilidades": {
@@ -137,6 +137,14 @@
       "tema": "💻 Inglés tech: README, commits y stand-up",
       "tipo": "domingo",
       "total": 37,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-07",
+      "tema": "1.1 Checkpoint: it’s/its, you’re/your, they’re/their/there, respuestas cortas",
+      "tipo": "normal",
+      "total": 33,
       "correctos": 0,
       "respondido": false
     }

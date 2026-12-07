@@ -35,3 +35,8 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V028 | feature | funcionalidad | Dark mode is a new feature. | FII-cher | 0 | 2026-12-07 | nueva |
 | V029 | deploy | desplegar a producción | We deploy on Fridays. | di-PLOI | 0 | 2026-12-07 | nueva |
 | V030 | update | actualización; novedades; actualizar | Version 0.3 is the latest update. | UP-deit | 0 | 2026-12-07 | nueva |
+| V031 | arrive | llegar | I arrive at the office at 8. | a-RAIV | 0 | 2026-12-08 | nueva |
+| V032 | leave | irse, salir (de un lugar) | Sorry, I have to leave now. | LIIV | 0 | 2026-12-08 | nueva |
+| V033 | floor | piso (de un edificio) | My apartment is on the third floor. | FLOR | 0 | 2026-12-08 | nueva |
+| V034 | next door | al lado | My neighbor lives next door. | nekst DOR | 0 | 2026-12-08 | nueva |
+| V035 | actually | en realidad (≠ actualmente) | Actually, I'm from Antofagasta, not Santiago. | AK-chu-a-li | 0 | 2026-12-08 | nueva |
