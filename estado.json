@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-08",
   "nivel": "A2",
   "tema_actual": "1.1 Verb to be, pronombres, posesivos",
   "racha": 0,
@@ -9,7 +9,7 @@
     "incorrectos": 0
   },
   "vocab": {
-    "total": 35,
+    "total": 41,
     "aprendidas": 0
   },
   "habilidades": {
@@ -145,6 +145,14 @@
       "tema": "1.1 Checkpoint: it’s/its, you’re/your, they’re/their/there, respuestas cortas",
       "tipo": "normal",
       "total": 33,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-08",
+      "tema": "1.1 Refuerzo: \"tener\" → to be (edad, hambre, miedo, razón)",
+      "tipo": "normal",
+      "total": 22,
       "correctos": 0,
       "respondido": false
     }

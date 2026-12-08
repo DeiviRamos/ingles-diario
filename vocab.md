@@ -40,3 +40,9 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V033 | floor | piso (de un edificio) | My apartment is on the third floor. | FLOR | 0 | 2026-12-08 | nueva |
 | V034 | next door | al lado | My neighbor lives next door. | nekst DOR | 0 | 2026-12-08 | nueva |
 | V035 | actually | en realidad (≠ actualmente) | Actually, I'm from Antofagasta, not Santiago. | AK-chu-a-li | 0 | 2026-12-08 | nueva |
+| V036 | hungry | con hambre | Are you hungry? | JAN-gri | 0 | 2026-12-09 | nueva |
+| V037 | thirsty | con sed | I'm thirsty after the gym. | TERS-ti | 0 | 2026-12-09 | nueva |
+| V038 | afraid (of) | con miedo (de) | I'm not afraid of mistakes. | a-FREID | 0 | 2026-12-09 | nueva |
+| V039 | lucky | con suerte, afortunado | You're lucky! The room is cheap. | LA-ki | 0 | 2026-12-09 | nueva |
+| V040 | in a hurry | apurado, con prisa | Sorry, I'm in a hurry. | in a JA-ri | 0 | 2026-12-09 | nueva |
+| V041 | tired | cansado/a | I'm tired after a 12-hour shift. | TAI-erd | 0 | 2026-12-09 | nueva |
