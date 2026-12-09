@@ -46,3 +46,8 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V039 | lucky | con suerte, afortunado | You're lucky! The room is cheap. | LA-ki | 0 | 2026-12-09 | nueva |
 | V040 | in a hurry | apurado, con prisa | Sorry, I'm in a hurry. | in a JA-ri | 0 | 2026-12-09 | nueva |
 | V041 | tired | cansado/a | I'm tired after a 12-hour shift. | TAI-erd | 0 | 2026-12-09 | nueva |
+| V042 | hometown | ciudad natal | My hometown is Antofagasta. | JOUM-taun | 0 | 2026-12-10 | nueva |
+| V043 | address | dirección (de una casa) | What's your address? | a-DRES | 0 | 2026-12-10 | nueva |
+| V044 | nearby | cerca, por aquí cerca | Is there a gym nearby? | nir-BAI | 0 | 2026-12-10 | nueva |
+| V045 | wrong number | número equivocado | Sorry, wrong number! | rong NAM-ber | 0 | 2026-12-10 | nueva |
+| V046 | What do you do? | ¿A qué te dedicas? | — What do you do? — I'm a data analyst. | uat du iu DU | 0 | 2026-12-10 | nueva |
