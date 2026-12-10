@@ -51,3 +51,9 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V044 | nearby | cerca, por aquí cerca | Is there a gym nearby? | nir-BAI | 0 | 2026-12-10 | nueva |
 | V045 | wrong number | número equivocado | Sorry, wrong number! | rong NAM-ber | 0 | 2026-12-10 | nueva |
 | V046 | What do you do? | ¿A qué te dedicas? | — What do you do? — I'm a data analyst. | uat du iu DU | 0 | 2026-12-10 | nueva |
+| V047 | team lead | líder de equipo, jefe/a directo/a | Carla is our team lead. | TIIM liid | 0 | 2026-12-11 | nueva |
+| V048 | meeting | reunión | The meeting is at 10. | MII-ting | 0 | 2026-12-11 | nueva |
+| V049 | ask | preguntar; pedir | I ask him about SQL. | ASK | 0 | 2026-12-11 | nueva |
+| V050 | explain | explicar (explain it to me) | He explains it to me. | eks-PLEIN | 0 | 2026-12-11 | nueva |
+| V051 | share | compartir | She shares her code with us. | SHER | 0 | 2026-12-11 | nueva |
+| V052 | deadline | fecha límite, plazo | The deadline is Friday. | DED-lain | 0 | 2026-12-11 | nueva |

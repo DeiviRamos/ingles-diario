@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-10",
   "nivel": "A2",
   "tema_actual": "1.1 Verb to be, pronombres, posesivos",
   "racha": 0,
@@ -9,7 +9,7 @@
     "incorrectos": 0
   },
   "vocab": {
-    "total": 46,
+    "total": 52,
     "aprendidas": 0
   },
   "habilidades": {
@@ -161,6 +161,14 @@
       "tema": "1.1 Refuerzo: preguntas con to be (Where are you from?, orden de palabras)",
       "tipo": "normal",
       "total": 22,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-10",
+      "tema": "1.1 Refuerzo: pronombres de objeto (me, him, her, us, them)",
+      "tipo": "normal",
+      "total": 23,
       "correctos": 0,
       "respondido": false
     }
