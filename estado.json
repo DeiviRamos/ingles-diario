@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10",
+  "actualizado": "2026-12-11",
   "nivel": "A2",
   "tema_actual": "1.1 Verb to be, pronombres, posesivos",
   "racha": 0,
@@ -9,7 +9,7 @@
     "incorrectos": 0
   },
   "vocab": {
-    "total": 52,
+    "total": 58,
     "aprendidas": 0
   },
   "habilidades": {
@@ -169,6 +169,14 @@
       "tema": "1.1 Refuerzo: pronombres de objeto (me, him, her, us, them)",
       "tipo": "normal",
       "total": 23,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-11",
+      "tema": "1.1 Refuerzo: detective de errores + 🎯 simulacro IELTS Speaking Part 1",
+      "tipo": "viernes",
+      "total": 28,
       "correctos": 0,
       "respondido": false
     }

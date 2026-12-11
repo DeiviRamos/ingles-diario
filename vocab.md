@@ -57,3 +57,9 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V050 | explain | explicar (explain it to me) | He explains it to me. | eks-PLEIN | 0 | 2026-12-11 | nueva |
 | V051 | share | compartir | She shares her code with us. | SHER | 0 | 2026-12-11 | nueva |
 | V052 | deadline | fecha límite, plazo | The deadline is Friday. | DED-lain | 0 | 2026-12-11 | nueva |
+| V053 | bag | bolso, cartera, mochila | What's in your bag? | BAG | 0 | 2026-12-12 | nueva |
+| V054 | map | mapa | Is it a map of the city? | MAP | 0 | 2026-12-12 | nueva |
+| V055 | Let's get… | tomemos / vamos por… (≠ take a coffee) | Let's get coffee! | lets GET KO-fi | 0 | 2026-12-12 | nueva |
+| V056 | currently | actualmente (≠ actually) | I'm currently a data analyst. | KE-rent-li | 0 | 2026-12-12 | nueva |
+| V057 | background | formación, experiencia previa | My background is in mining and data. | BAK-graund | 0 | 2026-12-12 | nueva |
+| V058 | looking for | buscando (siempre con for) | I'm looking for a job in tech. | LU-king for | 0 | 2026-12-12 | nueva |
