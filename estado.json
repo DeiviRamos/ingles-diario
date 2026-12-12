@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11",
+  "actualizado": "2026-12-12",
   "nivel": "A2",
   "tema_actual": "1.1 Verb to be, pronombres, posesivos",
   "racha": 0,
@@ -9,7 +9,7 @@
     "incorrectos": 0
   },
   "vocab": {
-    "total": 58,
+    "total": 66,
     "aprendidas": 0
   },
   "habilidades": {
@@ -177,6 +177,14 @@
       "tema": "1.1 Refuerzo: detective de errores + 🎯 simulacro IELTS Speaking Part 1",
       "tipo": "viernes",
       "total": 28,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-12",
+      "tema": "🌎 Vivir afuera: abrir una cuenta bancaria",
+      "tipo": "sabado",
+      "total": 22,
       "correctos": 0,
       "respondido": false
     }

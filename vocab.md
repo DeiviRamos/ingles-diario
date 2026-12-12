@@ -63,3 +63,11 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V056 | currently | actualmente (≠ actually) | I'm currently a data analyst. | KE-rent-li | 0 | 2026-12-12 | nueva |
 | V057 | background | formación, experiencia previa | My background is in mining and data. | BAK-graund | 0 | 2026-12-12 | nueva |
 | V058 | looking for | buscando (siempre con for) | I'm looking for a job in tech. | LU-king for | 0 | 2026-12-12 | nueva |
+| V059 | bank account | cuenta bancaria | I'd like to open a bank account. | BANK a-KAUNT | 0 | 2026-12-13 | nueva |
+| V060 | debit card | tarjeta de débito | Your debit card arrives in 5 days. | DE-bit kard | 0 | 2026-12-13 | nueva |
+| V061 | fee | comisión, cobro | Is there a monthly fee? | FII | 0 | 2026-12-13 | nueva |
+| V062 | photo ID | documento con foto | Can I see your photo ID? | FOU-tou ai-DII | 0 | 2026-12-13 | nueva |
+| V063 | proof of address | comprobante de domicilio | My lease is my proof of address. | PRUUF ov a-DRES | 0 | 2026-12-13 | nueva |
+| V064 | appointment | hora agendada, cita (≠ hour) | I'd like to make an appointment. | a-POINT-ment | 0 | 2026-12-13 | nueva |
+| V065 | sign | firmar | Please sign here. | SAIN | 0 | 2026-12-13 | nueva |
+| V066 | PIN | clave de la tarjeta (≠ password) | Choose a 4-digit PIN. | PIN | 0 | 2026-12-13 | nueva |
