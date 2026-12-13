@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12",
+  "actualizado": "2026-12-13",
   "nivel": "A2",
   "tema_actual": "1.1 Verb to be, pronombres, posesivos",
   "racha": 0,
@@ -9,7 +9,7 @@
     "incorrectos": 0
   },
   "vocab": {
-    "total": 66,
+    "total": 74,
     "aprendidas": 0
   },
   "habilidades": {
@@ -185,6 +185,14 @@
       "tema": "🌎 Vivir afuera: abrir una cuenta bancaria",
       "tipo": "sabado",
       "total": 22,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-13",
+      "tema": "💻 Inglés tech: issues, pull requests y code review",
+      "tipo": "domingo",
+      "total": 23,
       "correctos": 0,
       "respondido": false
     }

@@ -71,3 +71,11 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V064 | appointment | hora agendada, cita (≠ hour) | I'd like to make an appointment. | a-POINT-ment | 0 | 2026-12-13 | nueva |
 | V065 | sign | firmar | Please sign here. | SAIN | 0 | 2026-12-13 | nueva |
 | V066 | PIN | clave de la tarjeta (≠ password) | Choose a 4-digit PIN. | PIN | 0 | 2026-12-13 | nueva |
+| V067 | issue | problema o tarea reportada en GitHub (≠ subject) | I opened an issue about the login bug. | I-shu | 0 | 2026-12-14 | nueva |
+| V068 | pull request (PR) | solicitud para unir tus cambios | My PR is ready for review. | PUL ri-KUEST / pii-AR | 0 | 2026-12-14 | nueva |
+| V069 | review | revisar (código); revisión (≠ revise) | Can you review my PR? | ri-VIU | 0 | 2026-12-14 | nueva |
+| V070 | merge | unir (una rama con otra) | We merge the PR after the review. | MERCH | 0 | 2026-12-14 | nueva |
+| V071 | test | prueba; probar | All the tests are green. | TEST | 0 | 2026-12-14 | nueva |
+| V072 | install | instalar | Install Python first. | in-STOL | 0 | 2026-12-14 | nueva |
+| V073 | run | ejecutar (un comando, un script) | Run the tests before you push. | RAN | 0 | 2026-12-14 | nueva |
+| V074 | step | paso (sin "e" al inicio) | Step 1: clone the repo. | STEP | 0 | 2026-12-14 | nueva |
