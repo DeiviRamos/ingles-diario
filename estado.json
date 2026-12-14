@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-13",
+  "actualizado": "2026-12-14",
   "nivel": "A2",
   "tema_actual": "1.1 Verb to be, pronombres, posesivos",
   "racha": 0,
@@ -9,7 +9,7 @@
     "incorrectos": 0
   },
   "vocab": {
-    "total": 74,
+    "total": 82,
     "aprendidas": 0
   },
   "habilidades": {
@@ -193,6 +193,14 @@
       "tema": "💻 Inglés tech: issues, pull requests y code review",
       "tipo": "domingo",
       "total": 23,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-14",
+      "tema": "1.1 Refuerzo: el \"su\" (his/her/its/their/your) con árbol de familia y equipo",
+      "tipo": "normal",
+      "total": 22,
       "correctos": 0,
       "respondido": false
     }

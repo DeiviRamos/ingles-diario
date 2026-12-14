@@ -79,3 +79,11 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V072 | install | instalar | Install Python first. | in-STOL | 0 | 2026-12-14 | nueva |
 | V073 | run | ejecutar (un comando, un script) | Run the tests before you push. | RAN | 0 | 2026-12-14 | nueva |
 | V074 | step | paso (sin "e" al inicio) | Step 1: clone the repo. | STEP | 0 | 2026-12-14 | nueva |
+| V075 | kitchen | cocina (el lugar) | The kitchen is small. | KI-chen | 0 | 2026-12-15 | nueva |
+| V076 | living room | living, sala de estar | We relax in the living room. | LI-ving ruum | 0 | 2026-12-15 | nueva |
+| V077 | bedroom | dormitorio, pieza | My bedroom is upstairs. | BED-ruum | 0 | 2026-12-15 | nueva |
+| V078 | bathroom | baño | Where is the bathroom? | BAZ-ruum | 0 | 2026-12-15 | nueva |
+| V079 | upstairs | arriba (en el piso de arriba) | The bathroom is upstairs. | ap-STERZ | 0 | 2026-12-15 | nueva |
+| V080 | parents | papás (≠ parientes = relatives) | My parents live in Antofagasta. | PE-rents | 0 | 2026-12-15 | nueva |
+| V081 | siblings | hermanos (hombres y mujeres) | I have two siblings. | SI-blingz | 0 | 2026-12-15 | nueva |
+| V082 | boss | jefe/a | My boss is very friendly. | BOS | 0 | 2026-12-15 | nueva |
