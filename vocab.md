@@ -87,3 +87,10 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V080 | parents | papás (≠ parientes = relatives) | My parents live in Antofagasta. | PE-rents | 0 | 2026-12-15 | nueva |
 | V081 | siblings | hermanos (hombres y mujeres) | I have two siblings. | SI-blingz | 0 | 2026-12-15 | nueva |
 | V082 | boss | jefe/a | My boss is very friendly. | BOS | 0 | 2026-12-15 | nueva |
+| V083 | far (from) | lejos (de) | It's far from Perth. | FAR | 0 | 2026-12-16 | nueva |
+| V084 | early | temprano | It's very early. | ER-li | 0 | 2026-12-16 | nueva |
+| V085 | late | tarde (no a tiempo) ≠ afternoon | It's never too late. | LEIT | 0 | 2026-12-16 | nueva |
+| V086 | crew | cuadrilla, equipo de trabajo | My crew is small. | KRUU | 0 | 2026-12-16 | nueva |
+| V087 | safety | seguridad laboral (≠ security) | Safety is very important. | SEIF-ti | 0 | 2026-12-16 | nueva |
+| V088 | weather | el clima, el tiempo | The weather isn't like Calama. | UE-der | 0 | 2026-12-16 | nueva |
+| V089 | sunscreen | bloqueador solar | Sunscreen is in my bag. | SAN-skriin | 0 | 2026-12-16 | nueva |
