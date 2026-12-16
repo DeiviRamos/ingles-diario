@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-16",
   "nivel": "A2",
   "tema_actual": "1.1 Verb to be, pronombres, posesivos",
   "racha": 0,
@@ -9,7 +9,7 @@
     "incorrectos": 0
   },
   "vocab": {
-    "total": 89,
+    "total": 95,
     "aprendidas": 0
   },
   "habilidades": {
@@ -207,6 +207,14 @@
     {
       "fecha": "2026-12-15",
       "tema": "1.1 Refuerzo: sujeto obligatorio (It’s late) + negativas isn’t/aren’t/I’m not",
+      "tipo": "normal",
+      "total": 22,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-16",
+      "tema": "1.1 Refuerzo: ser y estar = to be (bored/boring, ready/smart, closed)",
       "tipo": "normal",
       "total": 22,
       "correctos": 0,

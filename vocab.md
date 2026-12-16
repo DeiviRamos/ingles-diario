@@ -94,3 +94,9 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V087 | safety | seguridad laboral (≠ security) | Safety is very important. | SEIF-ti | 0 | 2026-12-16 | nueva |
 | V088 | weather | el clima, el tiempo | The weather isn't like Calama. | UE-der | 0 | 2026-12-16 | nueva |
 | V089 | sunscreen | bloqueador solar | Sunscreen is in my bag. | SAN-skriin | 0 | 2026-12-16 | nueva |
+| V090 | gym | gimnasio | The gym is on the top floor. | YIM | 0 | 2026-12-17 | nueva |
+| V091 | lobby | hall de entrada, recepción | My boss is in the lobby. | LO-bi | 0 | 2026-12-17 | nueva |
+| V092 | rooftop | azotea, terraza del último piso | The rooftop is open in summer. | RUUF-top | 0 | 2026-12-17 | nueva |
+| V093 | way | camino, dirección; forma | Is this the right way? | UEI | 0 | 2026-12-17 | nueva |
+| V094 | open | abierto/a; abrir | The bank is open until 2 p.m. | OU-pen | 0 | 2026-12-17 | nueva |
+| V095 | closed | cerrado/a (≠ close = cerca) | The gym is closed on Sundays. | KLOUZD | 0 | 2026-12-17 | nueva |
