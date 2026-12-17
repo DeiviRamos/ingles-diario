@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16",
+  "actualizado": "2026-12-17",
   "nivel": "A2",
   "tema_actual": "1.1 Verb to be, pronombres, posesivos",
   "racha": 0,
@@ -9,7 +9,7 @@
     "incorrectos": 0
   },
   "vocab": {
-    "total": 95,
+    "total": 101,
     "aprendidas": 0
   },
   "habilidades": {
@@ -217,6 +217,14 @@
       "tema": "1.1 Refuerzo: ser y estar = to be (bored/boring, ready/smart, closed)",
       "tipo": "normal",
       "total": 22,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-17",
+      "tema": "1.1 Test de salida (to be, pronombres, posesivos)",
+      "tipo": "normal",
+      "total": 26,
       "correctos": 0,
       "respondido": false
     }

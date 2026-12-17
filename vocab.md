@@ -100,3 +100,9 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V093 | way | camino, dirección; forma | Is this the right way? | UEI | 0 | 2026-12-17 | nueva |
 | V094 | open | abierto/a; abrir | The bank is open until 2 p.m. | OU-pen | 0 | 2026-12-17 | nueva |
 | V095 | closed | cerrado/a (≠ close = cerca) | The gym is closed on Sundays. | KLOUZD | 0 | 2026-12-17 | nueva |
+| V096 | desk | escritorio | My desk is next to the window. | DESK | 0 | 2026-12-18 | nueva |
+| V097 | quiet | tranquilo, silencioso (≠ quite = bastante) | The office is quiet in the morning. | KUAI-et | 0 | 2026-12-18 | nueva |
+| V098 | noisy | ruidoso | The café is very noisy. | NOI-zi | 0 | 2026-12-18 | nueva |
+| V099 | dashboard | panel / tablero de datos | The dashboard shows the sales data. | DASH-bord | 0 | 2026-12-18 | nueva |
+| V100 | remote | remoto, a distancia | We're remote on Fridays. | ri-MOUT | 0 | 2026-12-18 | nueva |
+| V101 | lunch break | hora de almuerzo | My lunch break is at 1 p.m. | LANCH breik | 0 | 2026-12-18 | nueva |
