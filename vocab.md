@@ -106,3 +106,9 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V099 | dashboard | panel / tablero de datos | The dashboard shows the sales data. | DASH-bord | 0 | 2026-12-18 | nueva |
 | V100 | remote | remoto, a distancia | We're remote on Fridays. | ri-MOUT | 0 | 2026-12-18 | nueva |
 | V101 | lunch break | hora de almuerzo | My lunch break is at 1 p.m. | LANCH breik | 0 | 2026-12-18 | nueva |
+| V102 | colleague | colega, compañero/a de trabajo (≠ college) | This is my colleague, Priya. | KO-liig | 0 | 2026-12-19 | nueva |
+| V103 | welcome | bienvenido/a; dar la bienvenida | Welcome to the team! | UEL-kom | 0 | 2026-12-19 | nueva |
+| V104 | design | diseño; diseñar | She's in the design team. | di-SAIN | 0 | 2026-12-19 | nueva |
+| V105 | product | producto | It's a new product. | PRO-dakt | 0 | 2026-12-19 | nueva |
+| V106 | event | evento | The event is on Friday. | i-VENT | 0 | 2026-12-19 | nueva |
+| V107 | over there | allá, por allá | My desk is over there. | ou-ver DER | 0 | 2026-12-19 | nueva |

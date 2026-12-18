@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "nivel": "A2",
   "tema_actual": "1.1 Verb to be, pronombres, posesivos",
   "racha": 0,
@@ -9,7 +9,7 @@
     "incorrectos": 0
   },
   "vocab": {
-    "total": 101,
+    "total": 107,
     "aprendidas": 0
   },
   "habilidades": {
@@ -224,6 +224,14 @@
       "fecha": "2026-12-17",
       "tema": "1.1 Test de salida (to be, pronombres, posesivos)",
       "tipo": "normal",
+      "total": 26,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-18",
+      "tema": "1.1 Refuerzo: de la ficha a la frase (presentar personas) + 🎯 simulacro IELTS Reading T/F/NG",
+      "tipo": "viernes",
       "total": 26,
       "correctos": 0,
       "respondido": false
