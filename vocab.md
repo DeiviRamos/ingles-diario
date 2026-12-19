@@ -112,3 +112,9 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V105 | product | producto | It's a new product. | PRO-dakt | 0 | 2026-12-19 | nueva |
 | V106 | event | evento | The event is on Friday. | i-VENT | 0 | 2026-12-19 | nueva |
 | V107 | over there | allá, por allá | My desk is over there. | ou-ver DER | 0 | 2026-12-19 | nueva |
+| V108 | How's it going? | ¿cómo va?, ¿qué tal? | Hi, Tom! How's it going? | jauz it GOU-ing | 0 | 2026-12-20 | nueva |
+| V109 | What about you? | ¿y tú? | I'm from Chile. What about you? | uat a-baut IU | 0 | 2026-12-20 | nueva |
+| V110 | Same here | yo también, igual que yo | — I'm tired. — Same here! | seim JIR | 0 | 2026-12-20 | nueva |
+| V111 | holidays | fiestas de fin de año; vacaciones (CA: vacation) | Happy holidays! | JO-li-deiz | 0 | 2026-12-20 | nueva |
+| V112 | plans | planes | Any plans for the weekend? | PLANZ | 0 | 2026-12-20 | nueva |
+| V113 | Nice talking to you | un gusto conversar contigo (al despedirse) | Nice talking to you, Emma! | nais TO-king tu iu | 0 | 2026-12-20 | nueva |
