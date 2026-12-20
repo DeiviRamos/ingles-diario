@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19",
+  "actualizado": "2026-12-20",
   "nivel": "A2",
   "tema_actual": "1.1 Verb to be, pronombres, posesivos",
   "racha": 0,
@@ -9,7 +9,7 @@
     "incorrectos": 0
   },
   "vocab": {
-    "total": 113,
+    "total": 120,
     "aprendidas": 0
   },
   "habilidades": {
@@ -241,6 +241,14 @@
       "tema": "🌎 Vivir afuera: small talk en la fiesta de fin de año",
       "tipo": "sabado",
       "total": 21,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-20",
+      "tema": "💻 Inglés tech: troubleshooting y pedir ayuda por Slack",
+      "tipo": "domingo",
+      "total": 24,
       "correctos": 0,
       "respondido": false
     }

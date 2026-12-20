@@ -118,3 +118,10 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V111 | holidays | fiestas de fin de año; vacaciones (CA: vacation) | Happy holidays! | JO-li-deiz | 0 | 2026-12-20 | nueva |
 | V112 | plans | planes | Any plans for the weekend? | PLANZ | 0 | 2026-12-20 | nueva |
 | V113 | Nice talking to you | un gusto conversar contigo (al despedirse) | Nice talking to you, Emma! | nais TO-king tu iu | 0 | 2026-12-20 | nueva |
+| V114 | error message | mensaje de error | The error message is very long. | E-ror ME-sich | 0 | 2026-12-21 | nueva |
+| V115 | crash | caerse, cerrarse de golpe (una app); la caída | The app crashes every morning. | KRASH | 0 | 2026-12-21 | nueva |
+| V116 | down | caído, sin servicio (≠ fallen) | The server is down. | DAUN | 0 | 2026-12-21 | nueva |
+| V117 | log | registro de lo que hizo el programa | The error is in the log. | LOG | 0 | 2026-12-21 | nueva |
+| V118 | restart | reiniciar | Restart the app, please. | ri-START | 0 | 2026-12-21 | nueva |
+| V119 | stuck | trabado, sin poder avanzar (sin "e" al inicio) | I'm stuck on this bug. | STAK | 0 | 2026-12-21 | nueva |
+| V120 | thread | hilo de mensajes | Let's talk in the thread. | ZRED | 0 | 2026-12-21 | nueva |
