@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20",
+  "actualizado": "2026-12-21",
   "nivel": "A2",
   "tema_actual": "1.1 Verb to be, pronombres, posesivos",
   "racha": 0,
@@ -9,7 +9,7 @@
     "incorrectos": 0
   },
   "vocab": {
-    "total": 120,
+    "total": 127,
     "aprendidas": 0
   },
   "habilidades": {
@@ -249,6 +249,14 @@
       "tema": "💻 Inglés tech: troubleshooting y pedir ayuda por Slack",
       "tipo": "domingo",
       "total": 24,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-21",
+      "tema": "1.1 Refuerzo: this/that/these/those + to be (Navidad)",
+      "tipo": "normal",
+      "total": 22,
       "correctos": 0,
       "respondido": false
     }

@@ -125,3 +125,10 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V118 | restart | reiniciar | Restart the app, please. | ri-START | 0 | 2026-12-21 | nueva |
 | V119 | stuck | trabado, sin poder avanzar (sin "e" al inicio) | I'm stuck on this bug. | STAK | 0 | 2026-12-21 | nueva |
 | V120 | thread | hilo de mensajes | Let's talk in the thread. | ZRED | 0 | 2026-12-21 | nueva |
+| V121 | gift | regalo | This is my gift for you. | GIFT | 0 | 2026-12-22 | nueva |
+| V122 | Christmas Eve | Nochebuena (24 de dic.) | Our dinner is on Christmas Eve. | KRIS-mas IIV | 0 | 2026-12-22 | nueva |
+| V123 | beach | playa (¡"ii" larga!) | The party is on the beach. | BIICH | 0 | 2026-12-22 | nueva |
+| V124 | barbecue | asado, parrilla | Let's have a barbecue on Sunday. | BAR-bi-kiu | 0 | 2026-12-22 | nueva |
+| V125 | decorations | adornos | The decorations are beautiful. | de-ko-REI-shons | 0 | 2026-12-22 | nueva |
+| V126 | crowded | lleno de gente | The mall is crowded today. | KRAU-did | 0 | 2026-12-22 | nueva |
+| V127 | Merry Christmas! | ¡Feliz Navidad! | Merry Christmas, everyone! | ME-ri KRIS-mas | 0 | 2026-12-22 | nueva |

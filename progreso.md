@@ -3,7 +3,7 @@
 - **Nivel actual:** A2 (consolidando)
 - **Tema actual:** Módulo 1.1 — [GRAM] Verb to be, pronombres, posesivos
 - **Racha:** 0 días
-- **Última sesión:** 2026-12-20 (domingo: inglés tech, troubleshooting y pedir ayuda por Slack. Con 5/6 en la gramática del 18/12 se pasa a 1.2. Pendientes de respuesta: 2026-11-30, 12-01 y 12-05 a 12-19)
+- **Última sesión:** 2026-12-21 (lunes: 1.1 refuerzo — this/that/these/those + to be, reading "Christmas on the Beach". Con 5/6 en la "llave" del 18/12 se pasa a 1.2. Pendientes de respuesta: 2026-11-30, 12-01 y 12-05 a 12-20)
 
 ## Temas dominados
 (ninguno aún)
