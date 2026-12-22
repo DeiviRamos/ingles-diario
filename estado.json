@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "nivel": "A2",
   "tema_actual": "1.1 Verb to be, pronombres, posesivos",
   "racha": 0,
@@ -9,7 +9,7 @@
     "incorrectos": 0
   },
   "vocab": {
-    "total": 127,
+    "total": 134,
     "aprendidas": 0
   },
   "habilidades": {
@@ -255,6 +255,14 @@
     {
       "fecha": "2026-12-21",
       "tema": "1.1 Refuerzo: this/that/these/those + to be (Navidad)",
+      "tipo": "normal",
+      "total": 22,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-22",
+      "tema": "1.1 Refuerzo: profesiones y nacionalidades con to be (a/an, from + país)",
       "tipo": "normal",
       "total": 22,
       "correctos": 0,

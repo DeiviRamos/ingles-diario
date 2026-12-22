@@ -132,3 +132,10 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V125 | decorations | adornos | The decorations are beautiful. | de-ko-REI-shons | 0 | 2026-12-22 | nueva |
 | V126 | crowded | lleno de gente | The mall is crowded today. | KRAU-did | 0 | 2026-12-22 | nueva |
 | V127 | Merry Christmas! | ¡Feliz Navidad! | Merry Christmas, everyone! | ME-ri KRIS-mas | 0 | 2026-12-22 | nueva |
+| V128 | engineer | ingeniero/a (an engineer) | She's an engineer. | en-yi-NIIR | 0 | 2026-12-23 | nueva |
+| V129 | nurse | enfermero/a | Emma is a nurse. | NERS | 0 | 2026-12-23 | nueva |
+| V130 | intern | practicante (an intern) | He's an intern for three months. | IN-tern | 0 | 2026-12-23 | nueva |
+| V131 | company | empresa (≠ compañía de amigos) | I work for a mining company. | KAM-pa-ni | 0 | 2026-12-23 | nueva |
+| V132 | business card | tarjeta de presentación | This is my business card. | BIS-nes KARD | 0 | 2026-12-23 | nueva |
+| V133 | nationality | nacionalidad | What's your nationality? | na-sho-NA-li-ti | 0 | 2026-12-23 | nueva |
+| V134 | work for | trabajar para (una empresa) ≠ work in (área/lugar) | I work for a tech company. | WERK for | 0 | 2026-12-23 | nueva |
