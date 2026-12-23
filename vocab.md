@@ -139,3 +139,10 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V132 | business card | tarjeta de presentación | This is my business card. | BIS-nes KARD | 0 | 2026-12-23 | nueva |
 | V133 | nationality | nacionalidad | What's your nationality? | na-sho-NA-li-ti | 0 | 2026-12-23 | nueva |
 | V134 | work for | trabajar para (una empresa) ≠ work in (área/lugar) | I work for a tech company. | WERK for | 0 | 2026-12-23 | nueva |
+| V135 | hot | caluroso, caliente | It's hot in December. | JOT | 0 | 2026-12-24 | nueva |
+| V136 | freezing | helado, bajo cero (más que cold) | It's freezing in Toronto! | FRII-zing | 0 | 2026-12-24 | nueva |
+| V137 | snow | nieve | There's a lot of snow. | SNOU | 0 | 2026-12-24 | nueva |
+| V138 | midnight | medianoche | We open the gifts at midnight. | MID-nait | 0 | 2026-12-24 | nueva |
+| V139 | cozy | acogedor (UK: cosy) | My apartment is small but cozy. | KOU-zi | 0 | 2026-12-24 | nueva |
+| V140 | delicious | delicioso, muy rico | My grandma's food is delicious. | de-LI-shes | 0 | 2026-12-24 | nueva |
+| V141 | homesick | con nostalgia de casa/país (homesick for) | I'm a little homesick. | JOUM-sik | 0 | 2026-12-24 | nueva |
