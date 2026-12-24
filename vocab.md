@@ -146,3 +146,10 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V139 | cozy | acogedor (UK: cosy) | My apartment is small but cozy. | KOU-zi | 0 | 2026-12-24 | nueva |
 | V140 | delicious | delicioso, muy rico | My grandma's food is delicious. | de-LI-shes | 0 | 2026-12-24 | nueva |
 | V141 | homesick | con nostalgia de casa/país (homesick for) | I'm a little homesick. | JOUM-sik | 0 | 2026-12-24 | nueva |
+| V142 | present | regalo (= gift) | This present is for you. | PRE-zent | 0 | 2026-12-25 | nueva |
+| V143 | wrap | envolver (un regalo); la w no suena | Can you wrap this gift? | RAP | 0 | 2026-12-25 | nueva |
+| V144 | tag | etiqueta (de regalo, de ropa) | Read the tag: "For Mom". | TAG | 0 | 2026-12-25 | nueva |
+| V145 | tree | árbol | Our Christmas tree is small. | TRII | 0 | 2026-12-25 | nueva |
+| V146 | relatives | parientes (≠ parents = papás) | All my relatives are here. | RE-la-tivz | 0 | 2026-12-25 | nueva |
+| V147 | surprise | sorpresa | What a surprise! | ser-PRAIZ | 0 | 2026-12-25 | nueva |
+| V148 | Christmas Day | día de Navidad (25 de dic.) | On Christmas Day we rest. | KRIS-mas DEI | 0 | 2026-12-25 | nueva |

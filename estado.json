@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-24",
   "nivel": "A2",
   "tema_actual": "1.1 Verb to be, pronombres, posesivos",
   "racha": 0,
@@ -9,7 +9,7 @@
     "incorrectos": 0
   },
   "vocab": {
-    "total": 141,
+    "total": 148,
     "aprendidas": 0
   },
   "habilidades": {
@@ -271,6 +271,14 @@
     {
       "fecha": "2026-12-23",
       "tema": "1.1 Refuerzo: to be + adjetivos (orden adjetivo+sustantivo, sin -s) — Navidad",
+      "tipo": "normal",
+      "total": 22,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-24",
+      "tema": "1.1 Refuerzo: posesivos con regalos (Whose? mine/yours, 's) — Nochebuena",
       "tipo": "normal",
       "total": 22,
       "correctos": 0,
