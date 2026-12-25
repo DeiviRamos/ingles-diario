@@ -153,3 +153,10 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V146 | relatives | parientes (≠ parents = papás) | All my relatives are here. | RE-la-tivz | 0 | 2026-12-25 | nueva |
 | V147 | surprise | sorpresa | What a surprise! | ser-PRAIZ | 0 | 2026-12-25 | nueva |
 | V148 | Christmas Day | día de Navidad (25 de dic.) | On Christmas Day we rest. | KRIS-mas DEI | 0 | 2026-12-25 | nueva |
+| V149 | leftovers | sobras (de comida), siempre plural | We have leftovers for lunch. | LEFT-ou-verz | 0 | 2026-12-26 | nueva |
+| V150 | nap | siesta (take a nap) | Time for a nap! | NAP | 0 | 2026-12-26 | nueva |
+| V151 | hug | abrazo; abrazar | Big hug from Chile! | JAG | 0 | 2026-12-26 | nueva |
+| V152 | wish | desear | We wish you a Merry Christmas. | UISH | 0 | 2026-12-26 | nueva |
+| V153 | lonely | con sensación de soledad (≠ alone) | I'm a little lonely today. | LOUN-li | 0 | 2026-12-26 | nueva |
+| V154 | video call | videollamada | Let's make a video call. | VI-di-ou KOL | 0 | 2026-12-26 | nueva |
+| V155 | Boxing Day | 26 de dic., feriado en UK/Canadá/Australia/NZ | Boxing Day is a holiday in Canada. | BOK-sing DEI | 0 | 2026-12-26 | nueva |
