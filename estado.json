@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-25",
+  "actualizado": "2026-12-26",
   "nivel": "A2",
   "tema_actual": "1.1 Verb to be, pronombres, posesivos",
   "racha": 0,
@@ -9,7 +9,7 @@
     "incorrectos": 0
   },
   "vocab": {
-    "total": 155,
+    "total": 162,
     "aprendidas": 0
   },
   "habilidades": {
@@ -288,6 +288,14 @@
       "fecha": "2026-12-25",
       "tema": "1.1 Refuerzo: respuestas cortas con to be (Yes, I am / No, it isn't) + simulacro IELTS Speaking Part 2 — Navidad",
       "tipo": "viernes",
+      "total": 22,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-26",
+      "tema": "🌎 Vivir afuera: cambiar o devolver un regalo (Boxing Day)",
+      "tipo": "sabado",
       "total": 22,
       "correctos": 0,
       "respondido": false

@@ -160,3 +160,10 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V153 | lonely | con sensación de soledad (≠ alone) | I'm a little lonely today. | LOUN-li | 0 | 2026-12-26 | nueva |
 | V154 | video call | videollamada | Let's make a video call. | VI-di-ou KOL | 0 | 2026-12-26 | nueva |
 | V155 | Boxing Day | 26 de dic., feriado en UK/Canadá/Australia/NZ | Boxing Day is a holiday in Canada. | BOK-sing DEI | 0 | 2026-12-26 | nueva |
+| V156 | receipt | boleta, recibo (la p no suena) | Do you have the receipt? | ri-SIIT | 0 | 2026-12-27 | nueva |
+| V157 | refund | reembolso (get a refund) | Can I get a refund? | RII-fand | 0 | 2026-12-27 | nueva |
+| V158 | exchange | cambiar una cosa por otra; cambio | I want to exchange this hoodie. | iks-CHEINCH | 0 | 2026-12-27 | nueva |
+| V159 | size | talla, tamaño (también número de zapato) | It's the wrong size. | SAIZ | 0 | 2026-12-27 | nueva |
+| V160 | on sale | en oferta, rebajado (≠ in offer) | Everything is on sale today! | on SEIL | 0 | 2026-12-27 | nueva |
+| V161 | cashier | cajero/a | The cashier is very friendly. | ka-SHIIR | 0 | 2026-12-27 | nueva |
+| V162 | line (CA/US) / queue (UK/AU/NZ/IE) | fila | The line is very long! | LAIN / KIU | 0 | 2026-12-27 | nueva |
