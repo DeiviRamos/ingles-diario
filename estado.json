@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26",
+  "actualizado": "2026-12-27",
   "nivel": "A2",
   "tema_actual": "1.1 Verb to be, pronombres, posesivos",
   "racha": 0,
@@ -9,7 +9,7 @@
     "incorrectos": 0
   },
   "vocab": {
-    "total": 162,
+    "total": 169,
     "aprendidas": 0
   },
   "habilidades": {
@@ -297,6 +297,14 @@
       "tema": "🌎 Vivir afuera: cambiar o devolver un regalo (Boxing Day)",
       "tipo": "sabado",
       "total": 22,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-27",
+      "tema": "💻 Inglés tech: guía on-call y mensaje de Out of Office",
+      "tipo": "domingo",
+      "total": 21,
       "correctos": 0,
       "respondido": false
     }

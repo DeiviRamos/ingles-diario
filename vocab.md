@@ -167,3 +167,10 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V160 | on sale | en oferta, rebajado (≠ in offer) | Everything is on sale today! | on SEIL | 0 | 2026-12-27 | nueva |
 | V161 | cashier | cajero/a | The cashier is very friendly. | ka-SHIIR | 0 | 2026-12-27 | nueva |
 | V162 | line (CA/US) / queue (UK/AU/NZ/IE) | fila | The line is very long! | LAIN / KIU | 0 | 2026-12-27 | nueva |
+| V163 | on-call | de turno, de guardia (disponible por si algo falla) | Ana is on-call this week. | on-KOL | 0 | 2026-12-28 | nueva |
+| V164 | out of office (OOO) | fuera de la oficina, no disponible | I'm out of office until January 4. | AUT ov OF-is | 0 | 2026-12-28 | nueva |
+| V165 | back | de vuelta (be back on + fecha) | We're back on Monday. | BAK | 0 | 2026-12-28 | nueva |
+| V166 | urgent | urgente | Is it urgent? | ER-yent | 0 | 2026-12-28 | nueva |
+| V167 | reach out (to) | contactar, escribirle a alguien (sin "with") | Reach out to Tom on Slack. | riich AUT | 0 | 2026-12-28 | nueva |
+| V168 | schedule | calendario, horario, programación | Check the schedule. | SKE-yul / SHE-diul | 0 | 2026-12-28 | nueva |
+| V169 | sprint | ciclo de trabajo de 1–2 semanas (Scrum) | This sprint is two weeks long. | SPRINT | 0 | 2026-12-28 | nueva |
