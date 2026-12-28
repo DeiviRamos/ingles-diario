@@ -174,3 +174,10 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V167 | reach out (to) | contactar, escribirle a alguien (sin "with") | Reach out to Tom on Slack. | riich AUT | 0 | 2026-12-28 | nueva |
 | V168 | schedule | calendario, horario, programación | Check the schedule. | SKE-yul / SHE-diul | 0 | 2026-12-28 | nueva |
 | V169 | sprint | ciclo de trabajo de 1–2 semanas (Scrum) | This sprint is two weeks long. | SPRINT | 0 | 2026-12-28 | nueva |
+| V170 | resolution | propósito de Año Nuevo (New Year's resolution) | My resolution is to read more. | re-so-LU-shon | 0 | 2026-12-29 | nueva |
+| V171 | New Year's Eve | 31 de diciembre, noche de Año Nuevo (≠ New Year's Day) | We're at the beach on New Year's Eve. | niu YIRZ IIV | 0 | 2026-12-29 | nueva |
+| V172 | fireworks | fuegos artificiales (siempre plural) | The fireworks are amazing! | FAI-er-uerks | 0 | 2026-12-29 | nueva |
+| V173 | healthy | saludable, sano | My goal is to be healthy. | JEL-zi | 0 | 2026-12-29 | nueva |
+| V174 | fluent | fluido (fluent in English, no "of") | I want to be fluent in English. | FLU-ent | 0 | 2026-12-29 | nueva |
+| V175 | visa | visa | The working holiday visa is my goal. | VI-za | 0 | 2026-12-29 | nueva |
+| V176 | countdown | cuenta regresiva | The countdown is at 11:59. | KAUNT-daun | 0 | 2026-12-29 | nueva |
