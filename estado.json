@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-29",
   "nivel": "A2",
   "tema_actual": "1.1 Verb to be, pronombres, posesivos",
   "racha": 0,
@@ -9,7 +9,7 @@
     "incorrectos": 0
   },
   "vocab": {
-    "total": 176,
+    "total": 182,
     "aprendidas": 0
   },
   "habilidades": {
@@ -311,6 +311,14 @@
     {
       "fecha": "2026-12-28",
       "tema": "1.1 Refuerzo: metas 2027 con to be (My goal is to… / My goals are… / Mine is…)",
+      "tipo": "normal",
+      "total": 22,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-29",
+      "tema": "1.1 Refuerzo: to be + in/at/on (¿Dónde estás en Año Nuevo?)",
       "tipo": "normal",
       "total": 22,
       "correctos": 0,

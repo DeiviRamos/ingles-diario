@@ -181,3 +181,9 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V174 | fluent | fluido (fluent in English, no "of") | I want to be fluent in English. | FLU-ent | 0 | 2026-12-29 | nueva |
 | V175 | visa | visa | The working holiday visa is my goal. | VI-za | 0 | 2026-12-29 | nueva |
 | V176 | countdown | cuenta regresiva | The countdown is at 11:59. | KAUNT-daun | 0 | 2026-12-29 | nueva |
+| V177 | harbour (US: harbor) | bahía, puerto natural | The fireworks are over the harbour. | JAR-ber | 0 | 2026-12-30 | nueva |
+| V178 | view | vista (lo que ves) | The view from the rooftop is amazing. | VIU | 0 | 2026-12-30 | nueva |
+| V179 | bridge | puente | The bridge is very big. | BRICH | 0 | 2026-12-30 | nueva |
+| V180 | outside | afuera (≠ inside) | We're outside, on the street. | aut-SAID | 0 | 2026-12-30 | nueva |
+| V181 | at the moment | en este momento, ahora (no "in the moment") | At the moment, I'm in Chile. | at de MOU-ment | 0 | 2026-12-30 | nueva |
+| V182 | celebrate | celebrar | It's time to celebrate! | SE-le-breit | 0 | 2026-12-30 | nueva |

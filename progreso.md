@@ -3,7 +3,7 @@
 - **Nivel actual:** A2 (consolidando)
 - **Tema actual:** Módulo 1.1 — [GRAM] Verb to be, pronombres, posesivos
 - **Racha:** 0 días
-- **Última sesión:** 2026-12-28 (lunes: 1.1 refuerzo — metas 2027 con to be: My goal is to… / My goals are… / Mine is…; listening British Council "New Year's resolutions"; palabras: resolution, New Year's Eve, fireworks, healthy, fluent, visa, countdown. La "llave" del 18/12 sigue abierta: con 5/6 se pasa a 1.2. Pendientes de respuesta: 2026-11-30, 12-01 y 12-05 a 12-27)
+- **Última sesión:** 2026-12-29 (martes: 1.1 refuerzo — to be + in/at/on: at home, at work, in Sydney, on the balcony; reading original "New Year's Eve in two cities"; palabras: harbour, view, bridge, outside, at the moment, celebrate. La "llave" del 18/12 sigue abierta: con 5/6 se pasa a 1.2. Pendientes de respuesta: 2026-11-30, 12-01 y 12-05 a 12-28)
 
 ## Temas dominados
 (ninguno aún)
