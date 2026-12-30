@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-30",
   "nivel": "A2",
   "tema_actual": "1.1 Verb to be, pronombres, posesivos",
   "racha": 0,
@@ -9,7 +9,7 @@
     "incorrectos": 0
   },
   "vocab": {
-    "total": 182,
+    "total": 189,
     "aprendidas": 0
   },
   "habilidades": {
@@ -319,6 +319,14 @@
     {
       "fecha": "2026-12-29",
       "tema": "1.1 Refuerzo: to be + in/at/on (¿Dónde estás en Año Nuevo?)",
+      "tipo": "normal",
+      "total": 22,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2026-12-30",
+      "tema": "1.1 Refuerzo: to be en mensajes y llamadas (I’m on my way · Are you ready? · He isn’t available)",
       "tipo": "normal",
       "total": 22,
       "correctos": 0,

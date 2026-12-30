@@ -187,3 +187,10 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V180 | outside | afuera (≠ inside) | We're outside, on the street. | aut-SAID | 0 | 2026-12-30 | nueva |
 | V181 | at the moment | en este momento, ahora (no "in the moment") | At the moment, I'm in Chile. | at de MOU-ment | 0 | 2026-12-30 | nueva |
 | V182 | celebrate | celebrar | It's time to celebrate! | SE-le-breit | 0 | 2026-12-30 | nueva |
+| V183 | on my way | en camino ("voy en camino") | I'm on my way! | on mai UEI | 0 | 2026-12-31 | nueva |
+| V184 | ready | listo/a, preparado/a | Are you ready? | RE-di | 0 | 2026-12-31 | nueva |
+| V185 | almost | casi | I'm almost there. | OL-moust | 0 | 2026-12-31 | nueva |
+| V186 | traffic | tráfico, "taco" (in traffic, sin artículo) | Sorry, I'm in traffic. | TRA-fik | 0 | 2026-12-31 | nueva |
+| V187 | downstairs | abajo, en el piso de abajo (≠ upstairs) | We're downstairs, at the bar. | daun-STERZ | 0 | 2026-12-31 | nueva |
+| V188 | voicemail | mensaje de voz / buzón de voz | Please leave a voicemail. | VOIS-meil | 0 | 2026-12-31 | nueva |
+| V189 | call back | devolver la llamada (call me back) | Please call me back. | kol BAK | 0 | 2026-12-31 | nueva |
