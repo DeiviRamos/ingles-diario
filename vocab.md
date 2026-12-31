@@ -194,3 +194,10 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V187 | downstairs | abajo, en el piso de abajo (≠ upstairs) | We're downstairs, at the bar. | daun-STERZ | 0 | 2026-12-31 | nueva |
 | V188 | voicemail | mensaje de voz / buzón de voz | Please leave a voicemail. | VOIS-meil | 0 | 2026-12-31 | nueva |
 | V189 | call back | devolver la llamada (call me back) | Please call me back. | kol BAK | 0 | 2026-12-31 | nueva |
+| V190 | midnight | medianoche (at midnight) | It's almost midnight! | MID-nait | 0 | 2027-01-01 | nueva |
+| V191 | fireworks | fuegos artificiales (plural → are) | Where are the fireworks? | FAI-er-uerks | 0 | 2027-01-01 | nueva |
+| V192 | countdown | cuenta regresiva | The countdown starts at 11:59. | KAUNT-daun | 0 | 2027-01-01 | nueva |
+| V193 | crowd | multitud, mucha gente | The crowd is huge. | KRAUD | 0 | 2027-01-01 | nueva |
+| V194 | harbour | puerto, bahía (harbor en EE.UU.) | We're at the harbour. | JAR-ber | 0 | 2027-01-01 | nueva |
+| V195 | resolution | propósito de Año Nuevo | My resolution is to run 5 km. | re-so-LU-shon | 0 | 2027-01-01 | nueva |
+| V196 | wish | deseo; desear (Make a wish!) | My wish is to be here next year. | UISH | 0 | 2027-01-01 | nueva |
