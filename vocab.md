@@ -201,3 +201,9 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V194 | harbour | puerto, bahía (harbor en EE.UU.) | We're at the harbour. | JAR-ber | 0 | 2027-01-01 | nueva |
 | V195 | resolution | propósito de Año Nuevo | My resolution is to run 5 km. | re-so-LU-shon | 0 | 2027-01-01 | nueva |
 | V196 | wish | deseo; desear (Make a wish!) | My wish is to be here next year. | UISH | 0 | 2027-01-01 | nueva |
+| V197 | department | departamento, área (de una empresa) | Welcome to the department! | di-PART-ment | 0 | 2027-01-02 | nueva |
+| V198 | in charge of | a cargo de, encargado de (be in charge of) | She's in charge of IT. | in CHARCH ov | 0 | 2027-01-02 | nueva |
+| V199 | beside | al lado de (= next to; ≠ besides) | Maria is beside Ian. | bi-SAID | 0 | 2027-01-02 | nueva |
+| V200 | printer | impresora | He's next to the printer. | PRIN-ter | 0 | 2027-01-02 | nueva |
+| V201 | glasses | lentes, anteojos (siempre plural) | He's the one with glasses. | GLA-siz | 0 | 2027-01-02 | nueva |
+| V202 | hair | pelo (incontable → has short hair) | She has short dark hair. | JER | 0 | 2027-01-02 | nueva |
