@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01",
+  "actualizado": "2027-01-02",
   "nivel": "A2",
   "tema_actual": "1.1 Verb to be, pronombres, posesivos",
   "racha": 0,
@@ -9,7 +9,7 @@
     "incorrectos": 0
   },
   "vocab": {
-    "total": 202,
+    "total": 209,
     "aprendidas": 0
   },
   "habilidades": {
@@ -345,6 +345,14 @@
       "tema": "1.1 Refuerzo: ¿quién es quién? describir compañeros con to be (in charge of, the one with…, is vs has) + 🎯 simulacro IELTS Listening Part 1",
       "tipo": "viernes",
       "total": 28,
+      "correctos": 0,
+      "respondido": false
+    },
+    {
+      "fecha": "2027-01-02",
+      "tema": "🌎 Vivir afuera: hacer las compras en el supermercado (Where is/are…? How much is it/are they?)",
+      "tipo": "sabado",
+      "total": 22,
       "correctos": 0,
       "respondido": false
     }

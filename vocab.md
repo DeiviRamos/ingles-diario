@@ -207,3 +207,10 @@ Máximo ~8 palabras nuevas por día para no saturar.
 | V200 | printer | impresora | He's next to the printer. | PRIN-ter | 0 | 2027-01-02 | nueva |
 | V201 | glasses | lentes, anteojos (siempre plural) | He's the one with glasses. | GLA-siz | 0 | 2027-01-02 | nueva |
 | V202 | hair | pelo (incontable → has short hair) | She has short dark hair. | JER | 0 | 2027-01-02 | nueva |
+| V203 | groceries | las compras (comida y cosas de la casa) | I need to get some groceries. | GROU-se-riz | 0 | 2027-01-03 | nueva |
+| V204 | aisle | pasillo (del súper, del avión; la s es muda) | The rice is in aisle 5. | AIL | 0 | 2027-01-03 | nueva |
+| V205 | trolley / cart | carro del súper (trolley AU/NZ/UK/IE · cart CA/US) | The trolleys are outside. | TRO-li / KART | 0 | 2027-01-03 | nueva |
+| V206 | checkout | caja (donde pagas) | The checkout is over there. | CHEK-aut | 0 | 2027-01-03 | nueva |
+| V207 | tap | pagar acercando la tarjeta/celular (Can I tap?) | Can I tap? | TAP | 0 | 2027-01-03 | nueva |
+| V208 | fresh | fresco/a | The bread is fresh today. | FRESH | 0 | 2027-01-03 | nueva |
+| V209 | frozen | congelado/a | Frozen pizzas are in aisle 9. | FROU-zen | 0 | 2027-01-03 | nueva |
